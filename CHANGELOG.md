@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.13](https://github.com/karelvanhecke/kubelet-serving-approver/compare/v0.1.12...v0.1.13) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update gcr.io/distroless/static-debian13:nonroot docker digest to 8ce6dd8 ([#201](https://github.com/karelvanhecke/kubelet-serving-approver/issues/201)) ([bb19ded](https://github.com/karelvanhecke/kubelet-serving-approver/commit/bb19ded2e1b34f5b95b8e1f705a93609c879597f))
+* **deps:** update go to v1.27.5 ([#215](https://github.com/karelvanhecke/kubelet-serving-approver/issues/215)) ([aceeb9e](https://github.com/karelvanhecke/kubelet-serving-approver/commit/aceeb9e87f1a8efb4d8ad434730e3cec92310fbc))
+* **deps:** update kubernetes monorepo to v0.37.3 ([#207](https://github.com/karelvanhecke/kubelet-serving-approver/issues/207)) ([22bb9b8](https://github.com/karelvanhecke/kubelet-serving-approver/commit/22bb9b88fbdfa077c6ea2804b067df2bb4fa15d7))
+* **deps:** update kubernetes monorepo to v0.37.4 ([#212](https://github.com/karelvanhecke/kubelet-serving-approver/issues/212)) ([7fde7a0](https://github.com/karelvanhecke/kubelet-serving-approver/commit/7fde7a0779b223598871f433746d5a1a2f122379))
+* **deps:** update module github.com/miekg/dns to v1.1.74 ([#209](https://github.com/karelvanhecke/kubelet-serving-approver/issues/209)) ([7441387](https://github.com/karelvanhecke/kubelet-serving-approver/commit/7441387184a6f907cca68fd6559daef0677f531f))
+
 ## [0.1.12](https://github.com/karelvanhecke/kubelet-serving-approver/compare/v0.1.11...v0.1.12) (2026-11-17)
 
 
