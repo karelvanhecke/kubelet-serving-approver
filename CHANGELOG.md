@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.14](https://github.com/karelvanhecke/kubelet-serving-approver/compare/v0.1.13...v0.1.14) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/net to v0.64.0 [security] ([#218](https://github.com/karelvanhecke/kubelet-serving-approver/issues/218)) ([add044c](https://github.com/karelvanhecke/kubelet-serving-approver/commit/add044c538906e1540d28cf80a50cb455bbc83e1))
+
 ## [0.1.13](https://github.com/karelvanhecke/kubelet-serving-approver/compare/v0.1.12...v0.1.13) (2026-12-09)
 
 
