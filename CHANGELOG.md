@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.14](https://github.com/karelvanhecke/kubelet-serving-approver/compare/v0.1.13...v0.1.14) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/miekg/dns to v1.1.75 ([#229](https://github.com/karelvanhecke/kubelet-serving-approver/issues/229)) ([7173e2c](https://github.com/karelvanhecke/kubelet-serving-approver/commit/7173e2c3b194eeb02459c820f53cfa0f3551ce09))
+* **deps:** update module golang.org/x/net to v0.64.0 [security] ([#218](https://github.com/karelvanhecke/kubelet-serving-approver/issues/218)) ([add044c](https://github.com/karelvanhecke/kubelet-serving-approver/commit/add044c538906e1540d28cf80a50cb455bbc83e1))
+
 ## [0.1.13](https://github.com/karelvanhecke/kubelet-serving-approver/compare/v0.1.12...v0.1.13) (2026-12-09)
 
 
